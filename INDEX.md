@@ -1,13 +1,14 @@
 # AI 资源库 · 目录
 
 > 查询统一从这里开始。每个工具一篇详细文档，位于 `tools/` 对应类别目录下。
-> 最后更新：2026-12-26 ｜ 共收录 2 个工具
+> 最后更新：2026-12-26 ｜ 共收录 3 个工具
 
 ## websites（工具网站 / 在线产品）
 
 | 工具 | 一句话 | 标签 | 核实日期 |
 | --- | --- | --- | --- |
 | [MCP Market](tools/websites/mcpmarket.md) | 收录 MCP 服务器、客户端与 Agent Skills 的目录站，有中文界面和每日榜单 | MCP 目录, MCP 服务器发现, Agent Skills, 工具导航 | 2026-12-26 |
+| [MinerU](tools/websites/mineru.md) | 上海 AI Lab 开源的文档解析引擎，把 PDF、Office、图片、网页转成 LLM 可读的 Markdown / JSON | 文档解析, PDF 转 Markdown, OCR, RAG 数据准备, MCP | 2026-12-26 |
 | [Tavily](tools/websites/tavily.md) | 给 AI Agent 用的联网 API，覆盖网页搜索、正文抽取、站点爬取和研究报告 | AI 搜索 API, 联网搜索, 网页抽取, Agent 工具, MCP | 2026-12-26 |
 
 ## skills（Agent Skill）

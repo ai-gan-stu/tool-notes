@@ -9,7 +9,7 @@ pricing: freemium
 tested: false
 verified: 2026-12-26
 tags: ["MCP 目录", "MCP 服务器发现", "Agent Skills", "MCP 客户端", "工具导航"]
-related: []
+related: ["websites/modelscope-mcp.md"]
 ---
 
 # MCP Market

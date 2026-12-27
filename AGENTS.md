@@ -22,7 +22,7 @@ AI 资源库，收录 AI 工具的使用资料：工具网站 / 在线产品、A
 ## 2. 目录结构
 
 ```
-AI_Resourse/
+AI_Resource/
 ├── AGENTS.md            # 本手册
 ├── README.md            # 给人看的入门说明
 ├── INDEX.md             # 全库目录，查询统一从这里开始

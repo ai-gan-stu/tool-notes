@@ -81,8 +81,8 @@ related: ["websites/modelscope-mcp.md"]
 | [Glama](https://glama.ai/mcp/servers) | 同为大型 MCP 目录（2026-12-26 页面显示 15.3 万+），每个服务器标 license / quality / maintenance 评级，开放目录 API；没有 Hub 托管 | 想按许可证、维护活跃度先筛一遍，或需要 API 拉目录数据 |
 | [mcp.so](https://mcp.so) | 社区目录，2026-12-26 显示 21,327 个 MCP servers，详情页直接给 Claude / Cursor / VS Code 等客户端的可复制配置，另有 clients、skills、CLI 工具、loops 栏目 | 已经有目标、想直接复制配置接进客户端；或想顺带看 CLI 工具和可复用工作流 |
 | [PulseMCP](https://www.pulsemcp.com) | 定位"跟进 MCP 动态"，聚合目录 + The Agentic Loop 新闻通讯 | 主要想追生态新闻和更新，而不是按分类逛目录 |
-| 官方 MCP Registry | 协议官方维护的元数据注册表，命名空间校验更严，是许多目录的数据上游；只做登记，不做体验点评 | 要权威命名与元数据做程序化对接，或核实某个服务器是否官方登记 |
-| mcpmarket.cn（MCP市场） | 另一个独立中文站，自称收录 40,000+ servers，和 mcpmarket.com 不是同一家 | 想找中文社区型目录时可以看，但别和本站混为一谈 |
+| [官方 MCP Registry](https://modelcontextprotocol.io/registry/about) | 协议官方维护的元数据注册表，命名空间校验更严，是许多目录的数据上游；只做登记，不做体验点评 | 要权威命名与元数据做程序化对接，或核实某个服务器是否官方登记 |
+| [mcpmarket.cn（MCP市场）](https://mcpmarket.cn) | 另一个独立中文站，自称收录 40,000+ servers，和 mcpmarket.com 不是同一家 | 想找中文社区型目录时可以看，但别和本站混为一谈 |
 
 ## 结论
 
@@ -105,3 +105,4 @@ related: ["websites/modelscope-mcp.md"]
 ## 修订记录
 
 - 2026-12-26 创建
+- 2026-12-27 相似产品对比表补官方 MCP Registry、mcpmarket.cn 链接

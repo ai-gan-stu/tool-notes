@@ -76,10 +76,10 @@ related: []
 
 | 产品 | 与本工具的关键差异 | 什么情况下选它 |
 | --- | --- | --- |
-| Marker（Datalab） | 同为 PDF → Markdown，GPU 下吞吐更高；代码开源但模型权重带商业条款（营收 / 融资超阈值需商用许可） | 有 H100 / B200 级 GPU、批量原生 PDF 追求速度 |
-| Docling（IBM / LF AI & Data） | MIT 许可最宽松，CPU 可跑，直接输出 RAG 分块；中文、公式和表格精度通常不如 MinerU | 想把解析嵌进 Python 管线、许可证要求最宽松 |
-| Mistral OCR | 闭源 API（约 $4 / 千页，Batch 更低），多语言，返回边界框与置信度，可单容器自托管 | 多语言文档、需要坐标级结构化输出、接受按页付费 |
-| Mathpix | 公式识别标杆，约 $5 / 千页 + 一次性 setup 费，偏科研与 LaTeX 场景 | 核心需求是公式转 LaTeX、量不大且预算可接受 |
+| [Marker（Datalab）](https://github.com/datalab-to/marker) | 同为 PDF → Markdown，GPU 下吞吐更高；代码开源但模型权重带商业条款（营收 / 融资超阈值需商用许可） | 有 H100 / B200 级 GPU、批量原生 PDF 追求速度 |
+| [Docling（IBM / LF AI & Data）](https://github.com/docling-project/docling) | MIT 许可最宽松，CPU 可跑，直接输出 RAG 分块；中文、公式和表格精度通常不如 MinerU | 想把解析嵌进 Python 管线、许可证要求最宽松 |
+| [Mistral OCR](https://docs.mistral.ai/studio/document-processing/basic_ocr) | 闭源 API（约 $4 / 千页，Batch 更低），多语言，返回边界框与置信度，可单容器自托管 | 多语言文档、需要坐标级结构化输出、接受按页付费 |
+| [Mathpix](https://mathpix.com) | 公式识别标杆，约 $5 / 千页 + 一次性 setup 费，偏科研与 LaTeX 场景 | 核心需求是公式转 LaTeX、量不大且预算可接受 |
 
 ## 结论
 
@@ -101,3 +101,4 @@ related: []
 ## 修订记录
 
 - 2026-12-26 创建
+- 2026-12-27 相似产品对比表补 Marker、Docling、Mistral OCR、Mathpix 链接

@@ -81,7 +81,7 @@ related: ["websites/mcpmarket.md"]
 
 | 产品 | 与本工具的关键差异 | 什么情况下选它 |
 | --- | --- | --- |
-| 阿里云百炼 MCP 广场 | 阿里云企业级平台：One Key 统一鉴权、按量后付费、KMS 加密、权限与审计等企业能力，服务少而精选 | 企业生产、高并发、需要 SLA 和云上权限体系 |
+| [阿里云百炼 MCP 广场](https://help.aliyun.com/zh/model-studio/mcp-introduction) | 阿里云企业级平台：One Key 统一鉴权、按量后付费、KMS 加密、权限与审计等企业能力，服务少而精选 | 企业生产、高并发、需要 SLA 和云上权限体系 |
 | [MCP Market](mcpmarket.md) | 海外商业目录 + Hub 托管 + Skills 管理，英文为主，官网口径约 6.4 万 servers；强在工具包、团队权限、OAuth 连接 | 找海外 MCP、需要团队工具包与版本管理，能接受英文和美元计费 |
 | [mcp.so](https://mcp.so) | 独立社区目录，2026-12-26 显示 21,327 个 MCP servers，详情页给可直接复制的客户端配置；本身不托管 | 找具体 MCP 的接入配置、补充海外生态，不需要平台托管 |
 | [Glama](https://glama.ai/mcp/servers) | 2026-12 显示 15.3 万+ 条目，按 license / quality / maintenance 评级并开放 API；不托管 | 需要按许可证、质量、维护活跃度筛选，或程序化拉目录数据 |
@@ -106,3 +106,4 @@ related: ["websites/mcpmarket.md"]
 ## 修订记录
 
 - 2026-12-26 创建
+- 2026-12-27 相似产品对比表补阿里云百炼 MCP 广场链接

@@ -89,7 +89,7 @@ related: []
 | [Exa](https://exa.ai) | AI 原生语义检索索引，擅长找相似内容和实体发现，也提供正文抽取；不是传统关键词搜索 | 需要语义发现、相似文档 / 公司 / 人物列表，或更看重检索质量与索引透明度 |
 | [Firecrawl](https://www.firecrawl.dev) | 以爬取为核心（scrape / crawl / map / extract / search），按返回页面数计费，有开源版可自托管 | 主要任务是整站抓取、JS 较重的站点，或想自己部署爬虫 |
 | [Brave Search API](https://brave.com/search/api/) | 有独立网页索引，按请求计费更便宜，返回偏原始结果，需要自己清洗抽取 | 查询量大、对成本敏感，团队有能力自行处理结果 |
-| Perplexity Sonar（API） | 搜索和模型推理合成一次调用，直接产出带引用的成稿答案 | 要直接给用户看"带引用的回答"，不想自己管检索和总结 |
+| [Perplexity Sonar（API）](https://docs.perplexity.ai/) | 搜索和模型推理合成一次调用，直接产出带引用的成稿答案 | 要直接给用户看"带引用的回答"，不想自己管检索和总结 |
 
 ## 结论
 
@@ -113,3 +113,4 @@ related: []
 ## 修订记录
 
 - 2026-12-26 创建
+- 2026-12-27 相似产品对比表补 Perplexity Sonar 链接

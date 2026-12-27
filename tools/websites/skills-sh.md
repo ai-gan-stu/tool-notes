@@ -82,7 +82,7 @@ related: []
 
 | 产品 | 与本工具的关键差异 | 什么情况下选它 |
 | --- | --- | --- |
-| [ClawHub（OpenClaw 官方）](https://clawhub.ai) | 只服务 OpenClaw 的技能注册中心，版本管理与强制 VirusTotal 扫描更规范；2026 年初也发生过恶意技能事件 | 你只用 OpenClaw，且需要版本回滚和安全扫描 |
+| [ClawHub（OpenClaw 官方）](https://clawhub.ai) | 只服务 OpenClaw 的技能与插件注册中心：带 semver 版本、changelog，可按版本安装；发布版本自动跑安全审计（SkillSpector + VirusTotal + ClawScan），扫描未过的版本可能被隐藏。开放上传，2026-02 的 ClawHavoc 事件中 Koi 审计 2,857 个 skill 查出 341 个恶意 | 你只用 OpenClaw，需要按版本安装或回退，并想看现成的扫描摘要 |
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic 官方示例技能仓库（skill-creator、frontend-design、pdf、docx 等），数量少、官方维护 | 想学标准写法、只用官方参考技能，不想碰社区目录 |
 | [SkillsMP](https://skillsmp.com) | 爬取 GitHub 全量 SKILL.md 的搜索引擎，条目更多；只检索，不安装、不审计 | 做"有没有人做过"的调研，不用于一键安装 |
 | [Smithery](https://smithery.ai)（原 Smithery Skills） | 原以 MCP 连接与托管为主、另设技能注册区；2026-10-31 起关停连接 / 托管、API 与 CLI，`/skills` 页面已 404，仅剩 Arcade 运营的 MCP 目录 | 不再适合作为 Skill 来源；只找 MCP 目录时可顺带一看 |
@@ -103,8 +103,11 @@ related: []
 - 官方：Vercel 安全公告《Malicious agent skills listed on skills.sh》（2026-12-21）<https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh>
 - 官方：Vercel《State of agent skills》（2026-09）<https://vercel.com/blog/state-of-agent-skills>
 - 第三方：JFrog Security Research《LeaderboardCoup》（2026-12-21）<https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/>
+- 竞品：ClawHub 文档 <https://docs.openclaw.ai/clawhub>、安全审计 <https://docs.openclaw.ai/zh-CN/clawhub/security-audits>（访问日期 2026-12-27）
+- 第三方：The Hacker News《Researchers Find 341 Malicious ClawHub Skills Stealing Data from OpenClaw Users》（2026-02-02）<https://thehackernews.com/search/label/Open%20Source?start=120>
 
 ## 修订记录
 
 - 2026-12-26 创建
 - 2026-12-27 相似产品对比表补 ClawHub、SkillsMP、Smithery 链接；据 Smithery 官方公告更新 Smithery 现状（2026-10-31 关停连接托管，`/skills` 已 404）
+- 2026-12-27 核实并改写 ClawHub 行：官方文档确认含插件与按版本安装，自动安全审计（VirusTotal + ClawScan），原"强制 VirusTotal 扫描"收紧为"扫描未过可能被隐藏"；ClawHavoc 补 Koi 审计数据

@@ -82,10 +82,10 @@ related: []
 
 | 产品 | 与本工具的关键差异 | 什么情况下选它 |
 | --- | --- | --- |
-| ClawHub（OpenClaw 官方） | 只服务 OpenClaw 的技能注册中心，版本管理与强制 VirusTotal 扫描更规范；2026 年初也发生过恶意技能事件 | 你只用 OpenClaw，且需要版本回滚和安全扫描 |
+| [ClawHub（OpenClaw 官方）](https://clawhub.ai) | 只服务 OpenClaw 的技能注册中心，版本管理与强制 VirusTotal 扫描更规范；2026 年初也发生过恶意技能事件 | 你只用 OpenClaw，且需要版本回滚和安全扫描 |
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic 官方示例技能仓库（skill-creator、frontend-design、pdf、docx 等），数量少、官方维护 | 想学标准写法、只用官方参考技能，不想碰社区目录 |
-| SkillsMP | 爬取 GitHub 全量 SKILL.md 的搜索引擎，条目更多；只检索，不安装、不审计 | 做"有没有人做过"的调研，不用于一键安装 |
-| Smithery Skills | 以 MCP 连接与托管为主，另有技能注册区；按 RPC 用量收费 | 已经在用 Smithery 管理 MCP，顺手装少量技能 |
+| [SkillsMP](https://skillsmp.com) | 爬取 GitHub 全量 SKILL.md 的搜索引擎，条目更多；只检索，不安装、不审计 | 做"有没有人做过"的调研，不用于一键安装 |
+| [Smithery](https://smithery.ai)（原 Smithery Skills） | 原以 MCP 连接与托管为主、另设技能注册区；2026-10-31 起关停连接 / 托管、API 与 CLI，`/skills` 页面已 404，仅剩 Arcade 运营的 MCP 目录 | 不再适合作为 Skill 来源；只找 MCP 目录时可顺带一看 |
 
 ## 结论
 
@@ -107,3 +107,4 @@ related: []
 ## 修订记录
 
 - 2026-12-26 创建
+- 2026-12-27 相似产品对比表补 ClawHub、SkillsMP、Smithery 链接；据 Smithery 官方公告更新 Smithery 现状（2026-10-31 关停连接托管，`/skills` 已 404）
